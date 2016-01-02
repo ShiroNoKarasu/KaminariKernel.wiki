@@ -1,5 +1,3 @@
-### **Changelog:**
-
 **1.2.2:**
 * SELinux set back to Enforcing
 * Disabled AutoSMP hotplug
@@ -59,30 +57,74 @@
 * Changed zram size to 400MB
 
 **1.1.2:**
+* DanceDance and Alucard governors say goodbye
 
 **1.1.1:**
+* Switched to LZO compression (de nuevo)
+* Added Alucard and Impulse cpu govs
+* Slimbus overclocked a bit
+* Flashlight a lil bit more powerful
 
 **1.1:**
+* Moved out of the alpha stage since it's stable enough
+* Brought back Alucard, Mako, and Msm Hotplugs
 
 **1.1 Alpha 4:**
+* Reverted to Linaro toolchain
+* Increased CPU voltages
+* Decreased RAM frequency
 
 **1.1 Alpha 3:**
+* Built with SaberMod 6.0 toolchain
+* Fixed USB OTG and Kexec Hardboot
 
 **1.1 Alpha 2:**
+* Built with -O3 flag. XZ compression will stay (If you don't mind the slightly greater boot time)
+* Brought back msm hotplug & intelliplug (Thanks to flashhhh for intelli & thanks to hurtsky for msm)
+* Brought back intelliactive & intellidemand governors
+* Brought back bfq & tripndroid i/o schedulers
+* Added optimized SHA algorithms (Thanks to hurtsky - I've taken them from his kernel)
 
 **1.1 Alpha 1:**
+* Built from a new branch
+* Almost every feature from the 1.0.x versions is present
+* Asynchronous Fsync says goodbye (Apparently it was just a placebo)
+* Reverted almost all of hurtsky's changes
+* Built with -O2 flag and XZ compression
+* More stuff will be added later
 
 **1.0.10:**
+* Reverted hurtsky's RCU changes - these were causing kernel oops'es
+* Init.kaminari.sh updated a little
 
 **1.0.9:**
+* Some miscellaneous armv7 & sched tweaks
+* Some more tweaks from hurtsky's sources
 
 **1.0.8:**
+* Some video driver updates
+* Some armv7 updates
 
 **1.0.7:**
+* Bumped to 3.4.110
+* Merged some cm fixes
+* Dynamic Fsync has been gotten rid of (Was just a placebo)
+* Some other changes I don't remember
 
 **1.0.6 Revision 2:**
+* MSM hotplug ~~gloriously~~ returns
+* Built with SaberMod 5.2
 
 **1.0.6 Revision 1:**
+
+**1.0.6:**
+* Built with Linux Mint 17.2 "Rafaela" (Previous versions were built with Ubuntu GNOME 15.04 "Vivid Vervet")
+* Built with Linaro 4.9.4
+* Disabled device check on installation
+* Alucard hotplug says goodbye
+* Intelliactive and darkness governors say goodbye too (The former was sticking to the max frequency all the time)
+* KSM says goodbye as well (It's known to break camera if enabled)
+* Decreased CPU voltages again (Since the shutdowns on peregrine are due to dt2w - NULL pointer dereference)
 
 **1.0.5:**
 
