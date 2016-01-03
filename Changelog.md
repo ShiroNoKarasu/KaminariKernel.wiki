@@ -1,3 +1,6 @@
+**1.2.2 Revision 1:**
+* Fixed a potential issue with ADB on the latest TWRP release
+
 **1.2.2:**
 * SELinux set back to Enforcing
 * Disabled AutoSMP hotplug
