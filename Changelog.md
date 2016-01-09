@@ -1,3 +1,23 @@
+**1.3:**
+* Built from scratch
+* Compiled using Linaro 5.2 toolchain
+* All hotplugging drivers except Bricked were removed
+* Additional governors: Bioshock, Dancedance, Darkness, Impulse, Intelliactive, Lionheart, Smartmax, Yankactive, Yankdemand
+* Removed: Intellithermal
+* Kept: FauxSound, Kcal, DT2W, USB Fast Charge, and others
+* Fixed (finished) GPE+F2FS / Stock+Ext4 support
+* Fixed I/O scheduler override on stock ROMs
+* Fixed init.d support
+* SELinux set back to Permissive
+
+**1.2.3:**
+* Reverted to Linaro 4.9.4 toolchain
+* Removed CPU-Boost
+* Removed Powersuspend
+* Default governor changed to Interactive
+* State Notifier updates
+* Miscellaneous changes
+
 **1.2.2 Revision 1:**
 * Fixed a potential issue with ADB on the latest TWRP release
 
